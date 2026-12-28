@@ -1,0 +1,6 @@
+version: 1
+project: galeria-weselna
+sets:
+  - frontend-ui
+  - svelte
+  - go

@@ -1,0 +1,6 @@
+# skille agentów: odtwarza je `agentctl sync --project --apply`
+/.agents/skills/
+/.claude/skills/
+
+# prywatne notatki do nauki
+*.local.md
