@@ -1,5 +1,7 @@
 # Galeria weselna
 
+[![CI](https://github.com/Pepegakac123/galeria-weselna/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/Pepegakac123/galeria-weselna/actions/workflows/ci.yml)
+
 Wspólna galeria zdjęć z wesela. Gość skanuje kod QR, wrzuca zdjęcia z telefonu i ogląda zdjęcia innych, bez konta i instalowania aplikacji. Para na koniec pobiera całość.
 
 > **Status: w budowie.** Działa serwer ze stroną startową, wysyłania zdjęć jeszcze nie ma. Postęp widać w [issues](https://github.com/Pepegakac123/galeria-weselna/issues).

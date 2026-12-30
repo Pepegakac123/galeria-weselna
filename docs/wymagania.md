@@ -25,9 +25,9 @@ Pytanie: po co PR, skoro pracujesz sam?
 Pytanie: co dokładnie sprawdza ten test i kiedy zrobi się czerwony?
 
 ### 4. Pipeline CI
-- [ ] Workflow GitHub Actions
-- [ ] Build i testy na każdym PR
-- [ ] Raport z wynikami testów
+- [x] Workflow GitHub Actions
+- [x] Build i testy na każdym PR
+- [x] Raport z wynikami testów
 
 Pytanie: co uruchamia workflow i co się dzieje, gdy test padnie? (por. lab 5)
 
