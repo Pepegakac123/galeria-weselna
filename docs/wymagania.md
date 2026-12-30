@@ -5,22 +5,22 @@ Maksimum 10 pkt: punkty 1–5 po 1, prezentacja 2, trzy dodatkowe po 1.
 ## Obowiązkowe
 
 ### 1. Taski i backlog
-- [ ] Backlog w GitHub Projects
+- [x] Backlog w GitHub Projects
 - [x] Issues odpowiadające kolejnym etapom
-- [ ] Commity i PR-y powiązane z issues (`Closes #n`)
+- [x] Commity i PR-y powiązane z issues (`Closes #n`)
 
 Pytanie: skąd wiadomo, który commit realizuje które zadanie?
 
 ### 2. Repozytorium i Git
 - [x] Repo na GitHubie
-- [ ] README z opisem i instrukcją uruchomienia
-- [ ] Co najmniej jedna gałąź i PR scalony do `main`
+- [x] README z opisem i instrukcją uruchomienia
+- [x] Co najmniej jedna gałąź i PR scalony do `main`
 
 Pytanie: po co PR, skoro pracujesz sam?
 
 ### 3. Aplikacja i testy
-- [ ] Co najmniej 2 endpointy: `/` i np. `/api/photos` (slajd podaje `/products`; potwierdzić, że to tylko przykład)
-- [ ] Co najmniej 2 testy jednostkowe
+- [x] Co najmniej 2 endpointy: `/` i `/api/photos` (`/products` ze slajdu to tylko przykład)
+- [x] Co najmniej 2 testy jednostkowe
 
 Pytanie: co dokładnie sprawdza ten test i kiedy zrobi się czerwony?
 
