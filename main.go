@@ -11,7 +11,6 @@ func main() {
 	log.Fatal(http.ListenAndServe(":8080", newRouter()))
 }
 
-// newRouter jest osobno, żeby testy mogły sprawdzać adresy bez uruchamiania serwera.
 func newRouter() http.Handler {
 	mux := http.NewServeMux()
 	mux.HandleFunc("GET /{$}", handleHome) // {$} = dokładnie "/", inne adresy dostają 404
@@ -25,6 +24,5 @@ func handleHome(w http.ResponseWriter, r *http.Request) {
 
 func handlePhotos(w http.ResponseWriter, r *http.Request) {
 	w.Header().Set("Content-Type", "application/json")
-	// shortcut: zawsze pusta lista, prawdziwe zdjęcia dojdą w zadaniu 10
 	fmt.Fprintln(w, "[]")
 }
