@@ -4,18 +4,25 @@ import (
 	"encoding/json"
 	"net/http"
 	"net/http/httptest"
+	"strings"
 	"testing"
+	"testing/fstest"
 )
 
 func get(path string) *httptest.ResponseRecorder {
+	web := fstest.MapFS{"index.html": {Data: []byte("<h1>Strona testowa</h1>")}}
 	w := httptest.NewRecorder()
-	newRouter().ServeHTTP(w, httptest.NewRequest(http.MethodGet, path, nil))
+	newRouter(web).ServeHTTP(w, httptest.NewRequest(http.MethodGet, path, nil))
 	return w
 }
 
 func TestHome(t *testing.T) {
-	if w := get("/"); w.Code != http.StatusOK {
+	w := get("/")
+	if w.Code != http.StatusOK {
 		t.Errorf("GET / zwrócił %d, oczekiwano 200", w.Code)
+	}
+	if !strings.Contains(w.Body.String(), "Strona testowa") {
+		t.Errorf("GET / nie zwrócił index.html, tylko %q", w.Body)
 	}
 }
 
