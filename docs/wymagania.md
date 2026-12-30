@@ -59,4 +59,7 @@ Pytanie: czym różni się `plan` od `apply` i gdzie leży stan?
 
 Pytanie: dlaczego usunięcie pliku z hasłem nie wystarcza?
 
-Zapas: 13. Quality Gate (ochrona `main`, wymagany zielony CI).
+### 13. Quality Gate (zapas)
+- [x] Zmiany w `main` tylko przez PR z zielonym CI (reguła `ochrona main`)
+
+Pytanie: co się stanie, gdy test padnie w PR?

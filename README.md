@@ -56,6 +56,20 @@ Przy pracy nad stroną zostaw włączone `go run .`, a w drugim terminalu urucho
 | `/` | stronę w Svelte z `web/dist` |
 | `/api/photos` | listę zdjęć w JSON, na razie zawsze pustą |
 
+## Infrastruktura
+
+Zasoby Azure opisuje Terraform w `infra/`. Potrzebne: Terraform, Azure CLI i `az login`.
+
+```sh
+export ARM_SUBSCRIPTION_ID=$(az account show --query id -o tsv)
+cd infra
+terraform init
+terraform plan    # pokazuje, co się zmieni
+terraform apply   # wprowadza zmiany
+```
+
+Stan (`terraform.tfstate`) zostaje na komputerze i nie trafia do repo, bo zawiera klucze dostępu.
+
 ## Dokumentacja
 
 - [Zakres, decyzje i backlog](docs/ideas/galeria-weselna.md)
