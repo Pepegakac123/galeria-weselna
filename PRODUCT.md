@@ -28,7 +28,8 @@ Kod QR → imię albo „Pomiń” → galeria. Pierwszy ekran to galeria z duż
 
 - Zdjęcia i filmy do 60 s, z opcjonalnym krótkim podpisem; przerwane wysyłanie można ponowić.
 - Gość usuwa swoje, para każde. Para może wyłączyć wysyłanie.
-- Bez kont, polubień, komentarzy, rozpoznawania twarzy i akceptowania zdjęć przed publikacją.
+- Bez kont, rozpoznawania twarzy i akceptowania zdjęć przed publikacją.
+- Reakcje, ranking zdjęć, misje i ordery są w analizie: `docs/ideas/interakcje.md`.
 - Frontend: Svelte, wynik jako pliki statyczne podawane przez serwer Go.
 - Zakres i kolejność: `docs/ideas/galeria-weselna.md`.
 
