@@ -6,13 +6,13 @@ Maksimum 10 pkt: punkty 1–5 po 1, prezentacja 2, trzy dodatkowe po 1.
 
 ### 1. Taski i backlog
 - [ ] Backlog w GitHub Projects
-- [ ] Issues odpowiadające kolejnym etapom
+- [x] Issues odpowiadające kolejnym etapom
 - [ ] Commity i PR-y powiązane z issues (`Closes #n`)
 
 Pytanie: skąd wiadomo, który commit realizuje które zadanie?
 
 ### 2. Repozytorium i Git
-- [ ] Repo na GitHubie
+- [x] Repo na GitHubie
 - [ ] README z opisem i instrukcją uruchomienia
 - [ ] Co najmniej jedna gałąź i PR scalony do `main`
 
