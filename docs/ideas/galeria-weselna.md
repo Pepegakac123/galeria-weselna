@@ -38,9 +38,12 @@ Jedna strona dla jednego wesela, bez kont i instalowania aplikacji. Gość skanu
 - Konta i logowanie gości: zniechęca.
 - Wiele wesel: druga kopia wystarczy.
 - Rozpoznawanie twarzy: prywatność.
-- Ekran na sali, zadania foto, życzenia bez zdjęcia: nie są celem.
+- Ekran na sali, życzenia bez zdjęcia: nie są celem.
 - Akceptowanie zdjęć przed publikacją: para usuwa po fakcie.
 - Kody QR dla stolików i oś czasu: najwcześniej po zaliczeniu.
+
+## W analizie
+Reakcje, ranking zdjęć, misje i ordery: `docs/ideas/interakcje.md`. Nie są jeszcze w zakresie.
 
 ## Backlog
 Zadania 1–7 dają działający, oceniany szkielet. Reszta to funkcje.
