@@ -24,6 +24,18 @@ Wspólna galeria zdjęć z wesela. Gość skanuje kod QR, wrzuca zdjęcia z tele
 
 ## Uruchomienie
 
+### W kontenerze
+
+Potrzebny tylko Docker:
+
+```sh
+docker build -t galeria-weselna . && docker run --rm -p 8080:8080 galeria-weselna
+```
+
+Strona działa na http://localhost:8080, a `Ctrl+C` ją zatrzymuje.
+
+### Bez kontenera
+
 Potrzebne: Go 1.27 lub nowsze i Node.js 24 lub nowszy.
 
 ```sh
@@ -35,12 +47,12 @@ go test -v ./...            # testy
 
 Przy pracy nad stroną zostaw włączone `go run .`, a w drugim terminalu uruchom `npm --prefix web run dev`. Strona pod http://localhost:5173 odświeża się wtedy po każdej zmianie.
 
+### Adresy
+
 | Adres | Co zwraca |
 |---|---|
 | `/` | stronę w Svelte z `web/dist` |
 | `/api/photos` | listę zdjęć w JSON, na razie zawsze pustą |
-
-Uruchamianie w kontenerze dojdzie w [#4](https://github.com/Pepegakac123/galeria-weselna/issues/4).
 
 ## Dokumentacja
 
