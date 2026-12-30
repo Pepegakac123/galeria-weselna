@@ -8,3 +8,8 @@
 # frontend: zależności i wynik budowania
 /web/node_modules/
 /web/dist/
+
+# Terraform: stan zawiera klucze dostępu
+.terraform/
+*.tfstate*
+*.tfplan
