@@ -2,7 +2,7 @@
 
 Wspólna galeria zdjęć z wesela. Gość skanuje kod QR, wrzuca zdjęcia z telefonu i ogląda zdjęcia innych, bez konta i instalowania aplikacji. Para na koniec pobiera całość.
 
-> **Status: w budowie.** Działa prosty serwer, wysyłania zdjęć jeszcze nie ma. Postęp widać w [issues](https://github.com/Pepegakac123/galeria-weselna/issues).
+> **Status: w budowie.** Działa serwer ze stroną startową, wysyłania zdjęć jeszcze nie ma. Postęp widać w [issues](https://github.com/Pepegakac123/galeria-weselna/issues).
 
 ## Jak to ma działać
 
@@ -24,16 +24,20 @@ Wspólna galeria zdjęć z wesela. Gość skanuje kod QR, wrzuca zdjęcia z tele
 
 ## Uruchomienie
 
-Potrzebne: Go 1.27 lub nowsze.
+Potrzebne: Go 1.27 lub nowsze i Node.js 24 lub nowszy.
 
 ```sh
-go run .          # serwer na http://localhost:8080
-go test -v ./...  # testy
+npm --prefix web ci         # zależności strony
+npm --prefix web run build  # buduje stronę do web/dist
+go run .                    # serwer na http://localhost:8080
+go test -v ./...            # testy
 ```
+
+Przy pracy nad stroną zostaw włączone `go run .`, a w drugim terminalu uruchom `npm --prefix web run dev`. Strona pod http://localhost:5173 odświeża się wtedy po każdej zmianie.
 
 | Adres | Co zwraca |
 |---|---|
-| `/` | nazwę aplikacji, docelowo stronę w Svelte |
+| `/` | stronę w Svelte z `web/dist` |
 | `/api/photos` | listę zdjęć w JSON, na razie zawsze pustą |
 
 Uruchamianie w kontenerze dojdzie w [#4](https://github.com/Pepegakac123/galeria-weselna/issues/4).

@@ -4,3 +4,7 @@
 
 # prywatne notatki do nauki
 *.local.md
+
+# frontend: zależności i wynik budowania
+/web/node_modules/
+/web/dist/
