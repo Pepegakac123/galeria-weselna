@@ -44,7 +44,8 @@ Pytanie: jak GitHub loguje się do Azure i jak wrócić do poprzedniej wersji?
 ## Dodatkowe (wybrane 3)
 
 ### 7. Konteneryzacja
-- [ ] Wieloetapowy Dockerfile, ten sam obraz lokalnie i w Azure (por. lab 3 i 4)
+- [x] Wieloetapowy Dockerfile (por. lab 3 i 4)
+- [ ] Ten sam obraz lokalnie i w Azure
 
 Pytanie: po co kilka etapów w Dockerfile?
 
